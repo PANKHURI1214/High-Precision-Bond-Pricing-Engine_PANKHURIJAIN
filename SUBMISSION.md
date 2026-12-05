@@ -6,7 +6,7 @@
 
 **GitHub Repository Link:** https://github.com/PANKHURI1214/High-Precision-Bond-Pricing-Engine_PANKHURIJAIN
 
-**Target Commit Hash:** [7-40 character SHA]
+**Target Commit Hash:** 89cf6275ea35246b4d3ce4fd0d6949689609b87f
 
 ## 1. Problem Definition
 Price fixed-rate bonds deterministically and fast, honouring term-sheet conventions (day count, frequency, business-day rule, holidays, stubs), and report price sensitivity (duration, convexity, DV01, price elasticity). Everything runs offline; no external services.
