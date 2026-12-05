@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: bond-engine
+Version: 0.1.0
+Summary: Deterministic, offline, high-throughput bond pricing engine
+Requires-Python: >=3.10
+Provides-Extra: dev
+Requires-Dist: pytest==8.2.0; extra == "dev"
